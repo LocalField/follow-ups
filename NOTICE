@@ -1,0 +1,7 @@
+follow-ups
+
+`vp-vnp/EuclideanBridge.lean`, Part 1, contains definitions and proofs copied from openai/math
+(https://github.com/openai/math), commit 3344da5, directory lean/OAI/LinearAlgebra/SpectralBooks, licensed under the Apache
+License, Version 2.0. The files they come from and the changes made are listed at the top of that file.
+
+The libraries that the other files import are not included here. `check.sh` fetches them from their own repositories.

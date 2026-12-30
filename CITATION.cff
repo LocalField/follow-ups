@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "follow-ups: Lean 4 proofs on top of other formalizations"
+type: software
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/LocalField/follow-ups"
+authors:
+  - given-names: Brody
+    email: Brody01728@gmail.com
+    orcid: "https://orcid.org/0009-0007-8604-5996"
+keywords:
+  - entropic uncertainty
+  - VP vs VNP
+  - Vaught's conjecture
+  - Bombieri-Lang conjecture
+  - Connes embedding problem
+  - Lean 4
+  - Mathlib
+  - formal verification
