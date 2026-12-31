@@ -1,5 +1,7 @@
 # follow-ups
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25819277.svg)](https://doi.org/10.5281/zenodo.25819277)
+
 Short Lean 4 proofs that build on other people's formalizations. Some prove a consequence. Others test whether a definition
 in a large, new library means what it should.
 
@@ -34,4 +36,7 @@ takes much longer to build than the others. That is also why there is no CI here
 ## License
 
 Apache-2.0. One file contains code copied from openai/math under the same license: see [NOTICE](NOTICE).
-[PROVENANCE.md](PROVENANCE.md) says how this was made. To cite it, use [CITATION.cff](CITATION.cff).
+[PROVENANCE.md](PROVENANCE.md) says how this was made.
+
+To cite it: [CITATION.cff](CITATION.cff), DOI [10.5281/zenodo.25819277](https://doi.org/10.5281/zenodo.25819277) (all versions) or
+[10.5281/zenodo.25819278](https://doi.org/10.5281/zenodo.25819278) (v0.1.0).
